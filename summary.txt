@@ -1,0 +1,11 @@
+Task 1 - Data Cleaning and Preprocessing
+
+Dataset: Marketing Campaign
+
+Changes Made:
+1. Identified 24 missing values in the Income column.
+2. Replaced missing Income values using the median.
+3. Checked for duplicate rows; no duplicates were found.
+4. Converted Dt_Customer from object type to datetime format.
+5. Standardized column names by converting them to lowercase and replacing spaces with underscores.
+6. Saved the cleaned dataset as marketing_campaign_cleaned.csv.
